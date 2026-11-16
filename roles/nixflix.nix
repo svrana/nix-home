@@ -1,4 +1,7 @@
 { pkgs, config, lib, ... }:
+let
+  mediaUser = "shaw";
+in
 {
   sops.secrets = {
     "media/password" = {};
@@ -15,7 +18,7 @@
     enable = true;
     mediaDir = "/media";
     stateDir = "/media/.state";
-    mediaUsers = [ "shaw" ];
+    mediaUsers = [ mediaUser ];
 
     theme = {
       enable = true;
@@ -29,7 +32,7 @@
       enable = true;
       config = {
         apiKey._secret = config.sops.secrets."media/api_key".path;
-        hostConfig.username = "shaw";
+        hostConfig.username = mediaUser;
         hostConfig.password._secret = config.sops.secrets."media/password".path;
         hostConfig.bindAddress = "0.0.0.0";
       };
@@ -39,7 +42,7 @@
       enable = true;
       config = {
         apiKey._secret = config.sops.secrets."media/api_key".path;
-        hostConfig.username = "shaw";
+        hostConfig.username = mediaUser;
         hostConfig.password._secret = config.sops.secrets."media/password".path;
         hostConfig.bindAddress = "0.0.0.0";
       };
@@ -54,7 +57,7 @@
       enable = true;
       config = {
         apiKey._secret = config.sops.secrets."media/api_key".path;
-        hostConfig.username = "shaw";
+        hostConfig.username = mediaUser;
         hostConfig.password._secret = config.sops.secrets."media/password".path;
         hostConfig.bindAddress = "0.0.0.0";
         indexers = [
