@@ -114,17 +114,6 @@ in {
     maxCacheTtl = 8 * 60 * 60;
   };
   services.syncthing.enable = true;
-  # see overlay
-  programs.powerline-go = {
-    enable = false;
-    modules = [ "ssh" "perms" "venv" "gitlite" "cwd" ];
-    newline = false;
-    settings = {
-      cwd-mode = "dironly";
-      max-width = 65;
-      priority = "ssh,perms,venv,gitlite,cwd";
-    };
-  };
   programs.starship = {
     enable = true;
     settings = {
