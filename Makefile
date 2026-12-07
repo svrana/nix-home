@@ -46,4 +46,4 @@ home: ## Build home-manager configuration for the current system
 
 .PHONY: system
 system: ## Build system
-	nixos-rebuild --sudo switch --flake .
+	nixos-rebuild --sudo boot --flake .
