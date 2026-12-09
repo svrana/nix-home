@@ -45,5 +45,9 @@ home: ## Build home-manager configuration for the current system
 	home-manager switch --show-trace --flake .#${HOSTNAME}
 
 .PHONY: system
-system: ## Build system
+system: ## Build system config
+	nixos-rebuild --sudo switch --flake .
+
+.PHONY: system-upgrade
+system-upgrade: ## Build system
 	nixos-rebuild --sudo boot --flake .
