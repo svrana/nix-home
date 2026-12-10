@@ -5,8 +5,6 @@ SHELL := bash
 MAKEFLAGS += --warn-undefined-variables
 MAKEFLAGS += --no-builtin-rules
 
-DATE 		:= $(shell date +"%a %b %d %T %Y")
-UNAME_S 	:= $(shell uname -s | tr A-Z a-z)
 HOSTNAME := $(shell hostname)
 
 .PHONY: help
