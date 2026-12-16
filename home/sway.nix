@@ -85,8 +85,8 @@ in
       window = { hideEdgeBorders = "smart"; };
       focus = {
         followMouse = false;
-        #newWindow = "focus";
-        newWindow = "urgent";
+        newWindow = "focus";
+        #newWindow = "urgent";
       };
       fonts = config.my.wm.fonts;
       colors = {
