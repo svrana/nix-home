@@ -166,6 +166,8 @@ in
     completion-popovers=true
 
     [compose]
+    # do not include self in to: line when using reply-all
+    reply-to-self=false
     #
     # Specifies the command to run the editor with. It will be shown in an embedded
     # terminal, though it may also launch a graphical window if the environment
