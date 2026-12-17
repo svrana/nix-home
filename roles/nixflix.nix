@@ -99,7 +99,6 @@ in
     jellyfin = {
       enable = true;
       openFirewall = true;
-      network.localNetworkAddresses = [ "0.0.0.0" ];
       encoding = {
         enableHardwareEncoding = true;
         hardwareAccelerationType = "vaapi";
@@ -185,5 +184,4 @@ in
       apiKey._secret = config.sops.secrets."seerr/api_key".path;
     };
   };
-  systemd.services.seerr.environment.HOST = lib.mkForce "0.0.0.0";
 }
